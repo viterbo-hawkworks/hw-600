@@ -1,4 +1,8 @@
-# HW-600 — Early 6-prop HawkWorks aircraft
+<div align="center">
+  <img src="assets/brand/banner.png" alt="HW-600 — HAWK WORKS early hexacopter" width="100%">
+</div>
+
+# HW-600 — Early 6-prop HAWK WORKS aircraft
 
 **Repository status:** stub — created 2026-12-25 from alumni recollection. No design files, photos, firmware, or build records have been recovered yet.
 
@@ -7,7 +11,7 @@
 | Designation | HW-600 |
 | Propulsion | 6 props (hexacopter) |
 | Airframe class / unit | Class 0, unit 0 |
-| Role | Early HawkWorks 6-prop aircraft; base for the third-year HW-610/620/630 rebuilds |
+| Role | Early HAWK WORKS 6-prop aircraft; base for the third-year HW-610/620/630 rebuilds |
 | Built? | Yes |
 | Current condition / location | TBC — not yet inventoried |
 | Revival status | None recorded |
@@ -42,3 +46,16 @@ Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/
 - 2026-12-25 — Jon Fortney (alumnus), initial recollection. Unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
 
 [Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) · [Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) · [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md)
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/viterbo-university-logo-white.png">
+    <img src="assets/brand/viterbo-university-logo.png" width="140" alt="Viterbo University">
+  </picture>
+</p>
+<p align="center">
+  <sub><strong>HAWK WORKS</strong> · Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success<br>
+  Viterbo University · La Crosse, Wisconsin · <a href="https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works">Program page</a> · <a href="https://github.com/viterbo-hawkworks/hawkworks-handbook">Handbook</a> · <a href="https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/brand.md">Brand guide</a></sub>
+</p>
