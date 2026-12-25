@@ -1,51 +1,14 @@
 <div align="center">
-  <img src="assets/brand/banner.png" alt="HW-600 — HAWK WORKS early hexacopter" width="100%">
+  <img src="assets/brand/banner.png" alt="HW-600 - archived HAWK WORKS redirect" width="100%">
 </div>
 
-# HW-600 — Early 6-prop HAWK WORKS aircraft
+# HW-600 - moved into the HW-60X class repo
 
-**Repository status:** stub — created 2026-12-25 from alumni recollection. No design files, photos, firmware, or build records have been recovered yet.
+**This repository is archived.** The HW-600 record now lives in the airframe-class repo **[viterbo-hawkworks/hw-60x](https://github.com/viterbo-hawkworks/hw-60x)**. Each HAWK WORKS airframe class now has one repository, and individual aircraft live in folders inside it.
 
-| Quick facts | |
-|---|---|
-| Designation | HW-600 |
-| Propulsion | 6 props (hexacopter) |
-| Airframe class / unit | Class 0, unit 0 |
-| Role | Early HAWK WORKS 6-prop aircraft; base for the third-year HW-610/620/630 rebuilds |
-| Built? | Yes |
-| Current condition / location | TBC — not yet inventoried |
-| Revival status | None recorded |
-| Related repos | `hw-601` (twin), `hw-602` (planned sibling, never built), `hw-610`, `hw-620`, `hw-630` (third-year builds) |
-
-## What it was
-
-HW-600 was one of the program's first two known drone designs (with HW-800) and the first of the 6-prop family. A twin, **HW-601**, was built later, and a third class-0 unit, **HW-602**, was planned and had parts acquired but was never constructed.
-
-In the third-year HW-6XX project, the HW-600 aircraft were taken and turned into **HW-610, HW-620, and HW-630** by three teams. Whether all three of those aircraft were rebuilt from original HW-600 airframes, and exactly which parts carried over, is **TBC**.
-
-## Current condition and custody
-
-Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) and [where is everything](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/where-is-everything.md).
-
-## Open questions
-
-- How many HW-600 airframes were built? What were their specs (frame size, motors, ESCs, battery, flight controller before the 6X)?
-- What original HW-600 parts survive today, and what was reused in HW-610/620/630?
-- What is the origin of the design? Was it preceded by AV-500?
-- Where is it stored and in what condition?
-
-## What should live in this repo once found
-
-- Photos of the aircraft (original configuration and after rebuild)
-- Original design files, drawings, BOM, reports/slides
-- Flight logs and configuration (autopilot/firmware/parameters)
-- Notes on what changed when it became HW-610/620/630 (with links to those repos)
-
-## Sources
-
-- 2026-12-25 — Jon Fortney (alumnus), initial recollection. Unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
-
-[Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) · [Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) · [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md)
+- **[HW-600 record](https://github.com/viterbo-hawkworks/hw-60x/tree/main/hw-600)** — everything specific to HW-600
+- **[HW-60X class repo](https://github.com/viterbo-hawkworks/hw-60x)** — class 0, 6-prop early hexacopters
+- **[Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md)** — all aircraft and their class repos
 
 ---
 
